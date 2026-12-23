@@ -1,7 +1,7 @@
 # Production-optimized Dockerfile without editable install
 # Uses Alpine Linux with clean dependency installation
 
-FROM python:3-alpine
+FROM python:3.14-alpine
 
 # Install essential runtime dependencies
 RUN apk add --no-cache curl
